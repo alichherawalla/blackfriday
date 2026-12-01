@@ -1,0 +1,24 @@
+{
+  "name": "Off Grid AI Pro",
+  "url": "https://getoffgridai.co/pro/",
+  "description": "Private AI that runs on your own computer and phone: meeting notes, dictation, writing help and local AI chat",
+  "category": "ai",
+  "platforms": [
+    "mac",
+    "ios",
+    "android",
+    "windows",
+    "linux"
+  ],
+  "deal": "66% off lifetime: $119 → $39.99, auto-applied",
+  "pricing": "lifetime",
+  "price": {
+    "regular": 119,
+    "sale": 39.99,
+    "currency": "USD"
+  },
+  "discount": 66,
+  "startDate": "2026-11-27",
+  "endDate": "2027-01-02",
+  "icon": "https://getoffgridai.co/assets/apple-touch-icon.png"
+}
